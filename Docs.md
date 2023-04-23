@@ -8,6 +8,6 @@ _🌐 <a href="https://github.com/337yj/mov-in/files/11302631/-.pdf">파일 다�
 <br />
 
 ## 화면 정의서
-_🌐 <a href="https://www.figma.com/file/cyWWFPsXhzYLTgBZ03ky4j/MOV'IN?node-id=910-108">Figma로 바로가기</a>_
+_🌐 <a href="https://www.figma.com/file/cyWWFPsXhzYLTgBZ03ky4j/MOV'IN?node-id=1001-82&t=83kv7Gw6614PJJZj-4">Figma로 바로가기</a>_
 
 <br /><br />
