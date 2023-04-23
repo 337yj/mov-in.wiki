@@ -39,7 +39,7 @@
 <details>
 <summary><i>please open this toggle</i></summary>
 <br />
-<img width="450px" src="https://user-images.githubusercontent.com/94007890/233814085-a3deb186-6df3-40ab-90e3-f6a271c24c6f.png" />
+<img width="400px" src="https://user-images.githubusercontent.com/94007890/233814085-a3deb186-6df3-40ab-90e3-f6a271c24c6f.png" />
 
 </details>
 
