@@ -24,7 +24,7 @@
 
 ## <span> 김나임 `Member` </span>
 
-<img width="150px" src="https://user-images.githubusercontent.com/94007890/233814123-cf42dbd1-690e-40d5-abe4-38ce64697ff8.png" />
+<img width="200px" src="https://user-images.githubusercontent.com/94007890/233814123-cf42dbd1-690e-40d5-abe4-38ce64697ff8.png" />
 
 ### Stack
   `React` `JavaScript` `Sass` `HTML` `CSS` `classnames` `axios` `React-Router`
@@ -39,7 +39,7 @@
 <details>
 <summary><i>please open this toggle</i></summary>
 <br />
-<img width="700px" src="https://user-images.githubusercontent.com/94007890/233814085-a3deb186-6df3-40ab-90e3-f6a271c24c6f.png" />
+<img width="500px" src="https://user-images.githubusercontent.com/94007890/233814085-a3deb186-6df3-40ab-90e3-f6a271c24c6f.png" />
 
 </details>
 
