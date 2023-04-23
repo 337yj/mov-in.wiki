@@ -53,7 +53,6 @@ FAQComment | FAQ의 댓글 테이블
 
 #### 🌐<a href="http://ec2-3-39-25-160.ap-northeast-2.compute.amazonaws.com/api-docs#/">API 보러가기</a>
 
-<br />
 
 - Swagger를 통해 Client와 API 명세 공유
 
