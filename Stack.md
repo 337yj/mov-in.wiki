@@ -1,21 +1,25 @@
-<br />
-
 ### **Front-end**
 
-`React` `React Router` `React Hooks` `recoil` `javaScript`
+`React` `JavaScript` `react-router-dom` `Recoil`
 
 `Sass` `axios` `day.js`
 
 <br />
 
-### Back-end ㅣ Deploy
+### Back-end
 
-`Node.js` `yarn` `Swagger` `JWT` `S3`
+`Next.js` `mySql` `TypeScript` `Swagger` `JWT`
 
 <br />
 
-### Common
+### Deploy
 
-`git` `GitHub` `Figma` `Notion` `ESLint` `Prettier`
+`S3`  `Github Action`
+
+<br />
+
+### Common ㅣ Dev Tools
+
+`git` `GitHub` `Figma` `Notion` ㅣ `ESLint` `Prettier`
 
 <br /><br />
