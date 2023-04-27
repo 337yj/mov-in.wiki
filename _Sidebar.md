@@ -1,5 +1,6 @@
 <br />
-
+<img width="300" src="https://user-images.githubusercontent.com/94007890/234974937-be126966-f4ca-427e-9b33-d188a512505a.png" />
+<br /><br />
 <h2>INTRO</h2>
 <h4><a href="https://github.com/337yj/mov-in/wiki"> 🎞 Intro </a></h4>
 
