@@ -7,16 +7,21 @@
 
 
 <details>
-<summary><b>🏚 메인 페이지</b></summary>
-<img width="600" src="" />
+<summary><b>🏚 메인 페이지</b></summary><br />
+<img width="600" src="https://user-images.githubusercontent.com/94007890/234982932-d8931e24-aeda-4465-a93b-6967a10458e4.gif" /><br /><br />
+
+**검색**
+
+<img width="600" src="https://user-images.githubusercontent.com/94007890/234983504-569f6204-bdb1-4f90-97f3-6532016e9eb1.gif" />
+
 
 </details>
 
 <!-- ====================================================================================================================== -->
 
 <details>
-<summary><b>✔ 회원가입 | 로그인</b></summary>
-<img width="600" src="" />
+<summary><b>✔ 회원가입 | 로그인</b></summary><br />
+<img width="600" src="https://user-images.githubusercontent.com/94007890/234981408-5004d4bd-04d3-4730-ab86-c4d525b15d39.gif" />
 
 </details>
 
