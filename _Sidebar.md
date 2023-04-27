@@ -7,7 +7,7 @@
 <br />
 
 <h2>PROJECT</h2>
-<h4><a href="https://github.com/337yj/mov-in/wiki/Docs"> 🎬 Project Final View </a></h4>
+<h4><a href="https://github.com/337yj/mov-in/wiki/Final-View"> 🎬 Project Final View </a></h4>
 <h4><a href="https://github.com/337yj/mov-in/wiki/Docs"> 🎬 Docs </a></h4>
 <h4><a href="https://github.com/337yj/mov-in/wiki/Stack"> 🎬 Stack </a></h4>
 <h4><a href="https://github.com/337yj/mov-in/wiki/DB-schema-&-API"> 🎬 DB Schema | API </a></h4>
