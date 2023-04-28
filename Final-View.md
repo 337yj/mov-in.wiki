@@ -3,7 +3,9 @@
 
 ## 결과물 시연
 🌐<i><b><a href="https://docs.google.com/presentation/d/1JnfadJwwP_MBCHgDvdtqDPLkYxug3QtKDdRvb9JJ53I/edit?usp=sharing">시연 자료 바로가기</a></b></i>
-<br /><br />
+<br />
+<br />
+
 <table>
   <tr>
     <th>
