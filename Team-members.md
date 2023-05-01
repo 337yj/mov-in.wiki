@@ -45,7 +45,7 @@
 
 <br /><br />
 
-## <span> 김민정 `Member` </span>
+<!-- ## <span> 김민정 `Member` </span>
 
 <img width="200px" src="" />
 
@@ -62,5 +62,7 @@
 <br />
 <img width="700px" src="" />
 </details>
+
+-->
 
 <br /><br /><br />
