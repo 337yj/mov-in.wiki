@@ -1,6 +1,5 @@
 
-<img width="700" src="https://user-images.githubusercontent.com/94007890/234220020-9ebd6961-6137-44b5-83bd-e6fe8cbb585d.png" />
-
+<img width="700" src="https://github.com/337yj/mov-in/assets/94007890/6a98eaaf-6947-4533-b271-91286904903f" />
 
 ### **Front-end**
 
@@ -12,7 +11,7 @@
 
 ### Back-end
 
-`Next.js` `mySql` `TypeScript` `Swagger` `JWT`
+`Nest.js` `mySql` `TypeScript` `Swagger` `JWT`
 
 <br />
 
